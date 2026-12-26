@@ -35,3 +35,6 @@ Intern Details
 - Intern ID:CIS1325
 - Number of Weeks: 4 Weeks
 - Project Name: Auto Intensity Street Light
+Wokwi Simulation Link
+
+"Click here to view the Wokwi Simulation" (https://wokwi.com/projects/484480250695626753) 
